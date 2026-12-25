@@ -1,0 +1,5 @@
+controlled_format,v0.5.16,v0.5.23
+string,preserved,preserved
+input_text_array,schema_reject,preserved
+text_array,preserved,preserved
+string_with_wrong_value,marker_or_id_lost,marker_or_id_lost

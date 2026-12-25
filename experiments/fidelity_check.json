@@ -1,0 +1,2134 @@
+{
+  "codex_0.151_shape": {
+    "v0.5.16": {
+      "ok": false,
+      "errors": [
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "str"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "role"
+          ],
+          "msg": "Input should be 'user'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "str"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        }
+      ]
+    },
+    "v0.5.23": {
+      "ok": true,
+      "content": "Wall time: 0.0007 seconds\nOutput:TEST_RESULT_82471",
+      "type": "str"
+    }
+  },
+  "two_text_parts": {
+    "v0.5.16": {
+      "ok": false,
+      "errors": [
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "str"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "role"
+          ],
+          "msg": "Input should be 'user'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "str"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        }
+      ]
+    },
+    "v0.5.23": {
+      "ok": true,
+      "content": "PART_APART_B",
+      "type": "str"
+    }
+  },
+  "text_plus_image": {
+    "v0.5.16": {
+      "ok": false,
+      "errors": [
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "str"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "text"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Input should be a valid dictionary or instance of ChatCompletionMessageContentImageURL",
+          "type": "model_type"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "role"
+          ],
+          "msg": "Input should be 'user'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "str"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "text"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Input should be a valid dictionary or instance of ChatCompletionMessageContentImageURL",
+          "type": "model_type"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        }
+      ]
+    },
+    "v0.5.23": {
+      "ok": true,
+      "content": "TEXT_PART",
+      "type": "str"
+    }
+  },
+  "text_plus_input_file": {
+    "v0.5.16": {
+      "ok": false,
+      "errors": [
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "str"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "text"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageGenericParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "role"
+          ],
+          "msg": "Input should be 'user'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "str"
+          ],
+          "msg": "Input should be a valid string",
+          "type": "string_type"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            0,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "type"
+          ],
+          "msg": "Input should be 'text'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentTextPart",
+            "text"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "function-after[validate_payload(), ChatCompletionMessageContentThinkingPart]",
+            "type"
+          ],
+          "msg": "Input should be 'thinking' or 'reasoning'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "type"
+          ],
+          "msg": "Input should be 'image_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentImagePart",
+            "image_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "type"
+          ],
+          "msg": "Input should be 'video_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentVideoPart",
+            "video_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "type"
+          ],
+          "msg": "Input should be 'audio_url'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentAudioPart",
+            "audio_url"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "type"
+          ],
+          "msg": "Input should be 'tool_reference'",
+          "type": "literal_error"
+        },
+        {
+          "loc": [
+            "function-after[validate_thinking_parts_role(), ChatCompletionMessageUserParam]",
+            "content",
+            "list[union[ChatCompletionMessageContentTextPart,function-after[validate_payload(), ChatCompletionMessageContentThinkingPart],ChatCompletionMessageContentImagePart,ChatCompletionMessageContentVideoPart,ChatCompletionMessageContentAudioPart,ChatCompletionMessageContentToolReferenceBlock]]",
+            1,
+            "ChatCompletionMessageContentToolReferenceBlock",
+            "name"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        }
+      ]
+    },
+    "v0.5.23": {
+      "ok": true,
+      "content": "TEXT_PART",
+      "type": "str"
+    }
+  },
+  "string": {
+    "v0.5.16": {
+      "ok": true,
+      "content": "TEXT_PART",
+      "type": "str"
+    },
+    "v0.5.23": {
+      "ok": true,
+      "content": "TEXT_PART",
+      "type": "str"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+- **Question:** What cheaper alternatives would a gateway or hosted-inference vendor actually use instead of paying for an external compatibility review, how far do they go, do existing OSS tests catch a `function_call_output` representation change, and when does a paid review add value?
+
+- **Findings:**
+
+  - **Version pinning is the first line of defence, but it only narrows the matrix.** The SGLang bug was reproduced on `sglang 0.5.16` with `sglang-kernel 0.4.5` against Codex CLI 0.151.0; the report lists the full environment and the fix landed in later code. Pinning Codex and SGLang versions keeps a known-good pair stable, but someone still has to test the pinned pair when either side upgrades (source: https://github.com/sgl-project/sglang/issues/33867)
+
+  - **Record/replay is mature, cheap, and directly applicable.** WireMock can record real API traffic into stub mappings and immediately replay it, with filters, header capture, JSON body matching (`ignoreArrayOrder`, `ignoreExtraElements`), and repeat-requests-as-scenarios. Capturing one real Codex `/v1/responses` session and replaying it against SGLang is exactly this mechanism (source: https://wiremock.org/docs/record-playback/)
+
+  - **Codex itself already uses a WireMock mock server in its test suite.** `codex-rs/core/tests/common/responses.rs` is ~1,949 lines and stands up a fake Responses endpoint, including `function_call_output` helpers and a `validate_request_body_invariants` check (source: https://raw.githubusercontent.com/openai/codex/main/codex-rs/core/tests/common/responses.rs)
+
+  - **A public OpenAI-compatible conformance suite already exists.** `swiss-ai/model-compatibility-suite` (Apache-2.0) runs 7 deterministic suites / 31 tests with no LLM judge, supports `--record-responses`, multi-model and multi-provider comparison, and has 58 commits between 2026-06-29 and 2026-11-25. Its README describes itself as a conformance gate modelled on Android's CTS (source: https://github.com/swiss-ai/model-compatibility-suite)
+
+  - **Gateway-side translation/normalization is a standard product feature.** LiteLLM's gateway translates Responses requests into other providers' formats for non-OpenAI model groups (source: https://docs.litellm.ai/docs/harness/codex)
+
+  - **ngrok's AI Gateway translates among five API formats in both directions, buffered and streamed, at no extra fee.** It also reports every removed or changed parameter in the `Ngrok-AIG-Removed-Params` response header, which makes silent loss visible (source: https://ngrok.com/docs/ai-gateway/guides/use-any-model-with-any-sdk)
+
+  - **Canary releases and weighted traffic splits are available from the same gateways.** Portkey documents a 95/5 weighted canary config with analytics on cost, latency, errors and feedback (source: https://portkey.ai/docs/product/ai-gateway/canary-testing); LiteLLM documents canary deployment with Gateway API weighted backends (source: https://docs.litellm.ai/docs/proxy/deploy/ha/canary). These limit blast radius but detect a break only after users hit it.
+
+  - **Status pages are incident communication, not detection.** Checkly bundles status pages (1 on Hobby, $9/mo on Starter, $30/mo on Team) alongside monitors (source: https://www.checklyhq.com/pricing/). A status page would announce the `function_call_output` 400 after the fact; it would not catch it.
+
+  - **Existing OSS tests did not catch this exact bug.** SGLang issue #33867 describes the array `function_call_output.output` → 400 failure; a user reported it. The fix PR #33990 changed 9 lines in `serving_responses.py` and added 33 lines of regression test to `test_serving_responses.py`, and PR #35216 added `test_responses_codex_compat.py` (190 lines) plus two more test files (source: https://github.com/sgl-project/sglang/issues/33867; https://github.com/sgl-project/sglang/pull/33990; https://github.com/sgl-project/sglang/pull/35216)
+
+  - **Codex's own tests encode the array representation as expected, so they cannot catch the interop failure.** Its `function_call_output` tests use `output: [{"type":"input_text","text":"hello"}]`, and `validate_request_body_invariants` checks only call_id/orphan pairing and structural symmetry — never whether a downstream server's schema accepts the array (source: https://raw.githubusercontent.com/openai/codex/main/codex-rs/core/tests/common/responses.rs)
+
+  - **LiteLLM maintains Responses-to-chat normalization tests yet still shipped an array-output bug.** Issue #48832 (2026-10-28) showed `[{"type":"input_text","text":""}]` reaching Anthropic as literal JSON text; it was fixed on 2026-10-30. The reporter noted most clients send strings, so it was "low impact" (source: https://github.com/BerriAI/litellm/issues/48832)
+
+  - **Pydantic/JSON Schema contract tests alone would not have prevented it.** SGLang's 400 came from its chat-schema validation of the `function_call_output` payload: the schema was stricter than a legitimate client payload. Schema tests validate against your own model, not the peer's (source: https://github.com/sgl-project/sglang/issues/33867)
+
+  - **CI cost is negligible.** GitHub Actions lists $0.006/min for a Linux 2-core runner, and standard runners in public repositories are free. A 5-minute replay job costs $0.03 per run, about $0.60/month at 20 runs (source: https://docs.github.com/en/billing/concepts/product-billing/github-actions)
+
+  - **Commercial tooling is inexpensive at this scale.** Checkly is $24/mo Starter (25,000 API runs) and $64/mo Team (source: https://www.checklyhq.com/pricing/); PactFlow is free on Starter (2 integrations) or $115.42/mo Team billed yearly ($127 monthly) (source: https://pactflow.io/pricing/); WireMock Cloud is free for 1,000 calls/month with Enterprise quote-only (source: https://www.wiremock.io/get-pricing)
+
+  - **Implementation effort is small for one pair, larger for a matrix.** Public data shows the SGLang regression test was 33 lines and the fix 9 lines; a Codex replay harness is roughly a few hundred lines (one recorded session plus assertions), an inference of 1–3 engineer-days. A maintained multi-provider matrix resembles MCS: 31 tests, 7 suites, 58 commits over about five months (source: https://github.com/sgl-project/sglang/pull/33990; https://github.com/swiss-ai/model-compatibility-suite)
+
+  - **An external paid review adds value when the deliverable is a certified matrix, not a script.** That means many client × server × model × version combinations, proprietary clients whose payloads are not inspectable, silent semantic corruption rather than a clean 400, or evidence a customer/SLA/security review requires. The SGLang and LiteLLM issues show real gaps that OSS suites closed only reactively, after users reported them (source: https://github.com/sgl-project/sglang/issues/33867; https://github.com/BerriAI/litellm/issues/48832)
+
+  - **It adds little value when one pinned pair is enough.** A recorded Codex session replayed through WireMock, plus assertions on the representation, covers the experiment's case in hours; gateway normalization absorbs variance; MCS provides a ready conformance gate; canary traffic splits plus fast rollback contain the rest. Public tooling prices put the whole substitute stack at roughly $0–130/month (source: https://wiremock.org/docs/record-playback/; https://github.com/swiss-ai/model-compatibility-suite; https://www.checklyhq.com/pricing/)
+
+- **Confidence:** medium — strong public evidence for the practices, the confirmed OSS test gap, and list prices; no public data on engineer-hours, private vendor testing, or willingness to pay $500.
+
+- **Open questions:** How many engineer-hours a real gateway spends building and maintaining its compatibility harness (not public). Whether gateways already run cross-client conformance privately (their docs do not say). Whether SGLang 0.5.23's flattening is lossless for multi-part outputs (not independently verified here). LiteLLM's `test_function_call_output_normalization.py` now 404s at the indexed path, so its current content could not be checked. Whether a vendor would pay $500 per review rather than assign one engineer for a day.
