@@ -2,7 +2,9 @@
 
 Last updated: 2026-12-25 (UTC)
 Workspace: `/home/shiva/projects`
-Repository: `https://github.com/RavaniRoshan/agent-upgrade-check` (private; pushed 2026-12-25)
+Repository: `https://github.com/RavaniRoshan/agent-upgrade-check` (public; pushed 2026-12-25)
+Shared skill: `~/.agents/skills/agent-upgrade-check/SKILL.md` (symlinked for all agents;
+global pointer in `~/.kimi-code/AGENTS.md`)
 Supplied kit: `/home/shiva/projects/agent-upgrade-replay` (11 files, treated as `inputs/`)
 
 ## Note on GOAL.md

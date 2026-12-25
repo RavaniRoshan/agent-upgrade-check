@@ -1,6 +1,6 @@
 # Agent Upgrade Check — Research
 
-Repository: `https://github.com/RavaniRoshan/agent-upgrade-check` (private).
+Repository: `https://github.com/RavaniRoshan/agent-upgrade-check` (public).
 
 Research snapshot (2026-12-24) on whether continuous compatibility infrastructure for AI coding
 agents, inference providers, model gateways, and MCP integrations is worth the next development
