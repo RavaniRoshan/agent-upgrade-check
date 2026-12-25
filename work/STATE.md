@@ -1,7 +1,8 @@
 # Agent Upgrade Check — Research State
 
-Last updated: 2026-12-24 (UTC)
+Last updated: 2026-12-25 (UTC)
 Workspace: `/home/shiva/projects`
+Repository: `https://github.com/RavaniRoshan/agent-upgrade-check` (private; pushed 2026-12-25)
 Supplied kit: `/home/shiva/projects/agent-upgrade-replay` (11 files, treated as `inputs/`)
 
 ## Note on GOAL.md
